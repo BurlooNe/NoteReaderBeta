@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+python-multipart
+opencv-python-headless
+numpy
+# YOLO ağırlığı (models/omr.pt) kullanacaksan:
+# ultralytics

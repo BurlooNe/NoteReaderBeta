@@ -1,0 +1,72 @@
+{
+ "data": "datasets/synth",
+ "oracle": true,
+ "app_conf": 0.25,
+ "weights": null,
+ "conditions": [
+  "temiz",
+  "jpeg",
+  "bulanik",
+  "gurultu",
+  "dusuk_coz",
+  "egik"
+ ],
+ "pages_per_condition": {
+  "temiz": 30,
+  "jpeg": 30,
+  "bulanik": 30,
+  "gurultu": 30,
+  "dusuk_coz": 30,
+  "egik": 30
+ },
+ "task": {
+  "kahin-etiket|temiz": {
+   "nota_recall": 0.9937,
+   "nota_precision": 0.9964,
+   "sure_dogru": 0.9787,
+   "olcu_tamam": 0.907,
+   "tam_dogru": 0.2,
+   "ms": 1142.02
+  },
+  "kahin-etiket|jpeg": {
+   "nota_recall": 0.9937,
+   "nota_precision": 0.9964,
+   "sure_dogru": 0.9785,
+   "olcu_tamam": 0.9113,
+   "tam_dogru": 0.1667,
+   "ms": 1103.9167
+  },
+  "kahin-etiket|bulanik": {
+   "nota_recall": 0.9937,
+   "nota_precision": 0.9964,
+   "sure_dogru": 0.8556,
+   "olcu_tamam": 0.7137,
+   "tam_dogru": 0.0333,
+   "ms": 1344.7267
+  },
+  "kahin-etiket|gurultu": {
+   "nota_recall": 0.9937,
+   "nota_precision": 0.9964,
+   "sure_dogru": 0.9773,
+   "olcu_tamam": 0.9024,
+   "tam_dogru": 0.2,
+   "ms": 1285.2633
+  },
+  "kahin-etiket|dusuk_coz": {
+   "nota_recall": 0.9937,
+   "nota_precision": 0.9964,
+   "sure_dogru": 0.8585,
+   "olcu_tamam": 0.7131,
+   "tam_dogru": 0.0333,
+   "ms": 1343.43
+  },
+  "kahin-etiket|egik": {
+   "nota_recall": 0.9642,
+   "nota_precision": 0.9668,
+   "sure_dogru": 0.9483,
+   "olcu_tamam": 0.8402,
+   "tam_dogru": 0.0667,
+   "ms": 1111.73
+  }
+ }
+}

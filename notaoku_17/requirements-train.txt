@@ -1,0 +1,6 @@
+# YOLO eğitimi, değerlendirme ve sentetik veri üretimi (uygulamayı çalıştırmak için gerekmez)
+ultralytics>=8.3      # AGPL-3.0
+verovio>=4.0          # LGPL-3.0, sentetik veri üretimi
+cairosvg              # LGPL-3.0-or-later, SVG -> PNG
+opencv-python-headless
+numpy
