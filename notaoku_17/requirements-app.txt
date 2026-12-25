@@ -1,8 +1,0 @@
-PySide6>=6.6        # QtMultimedia (Çal) dahil; -Essentials paketinde ses modülü yok
-mss
-opencv-python-headless
-numpy
-# YOLO (isteğe bağlı, models/omr.pt varsa kullanılır):
-# ultralytics
-# Gerçek enstrüman sesi: assets/sound/GeneralUser-GS.sf2 pakette gelir. Çalıcı olarak tinysoundfont'u başlatıcı
-# ayrıca "--no-deps" ile kurar (bu dosyada değil; pyaudio bağımlılığı gereksiz). Kurulamazsa yerleşik çalıcı kullanılır.

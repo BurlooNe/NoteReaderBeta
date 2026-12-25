@@ -10,3 +10,5 @@ data/
 *.npz
 *.pt
 *.zip
+notaoku_16/
+notaoku_17/
